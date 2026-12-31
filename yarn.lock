@@ -271,8 +271,8 @@
 
 "@babel/traverse@^7.22.5", "@babel/traverse@^7.22.6", "@babel/traverse@^7.22.8":
   version "7.22.8"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.22.8.tgz#4d4451d31bc34efeae01eac222b514a77aa4000e"
-  integrity sha512-y6LPR+wpM2I3qJrsheCTwhIinzkETbplIgPBbwvqPKc+uljeA5gP+3nP8irdYt1mjQaDnlIcG+dw8OjAco4GXw==
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.22.8/f95fe9df-8129-4543-a2d1-854b05dff216/344908bb-3654-4e9b-83c4-6bed5231b1a2/traverse-7.22.8.tgz#2ab250d27b2a3ab82fdf84fada1ed0f4369c20bf"
+  integrity sha512-f9+OdslBtcMSCXmYXE+xsNxMzNLBKxepSqoSjaECp+kHL5lBpELBlI7lMWX+aw7ao1mDGw+rTxZqS/VMXOlSqA==
   dependencies:
     "@babel/code-frame" "^7.22.5"
     "@babel/generator" "^7.22.7"
